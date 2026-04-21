@@ -12,7 +12,7 @@ const PHOTO_PRIMARY = siteConfig.drAryaniProfileSrc;
 const PHOTO_FALLBACK = "/images/dr-aryani-hero.svg";
 
 export function DrAryaniHero() {
-  const [photoSrc, setPhotoSrc] = useState(PHOTO_PRIMARY);
+  const [photoSrc, setPhotoSrc] = useState<string>(PHOTO_PRIMARY);
 
   return (
     <section className="relative overflow-hidden border-b border-navy-950/10">
@@ -71,7 +71,11 @@ export function DrAryaniHero() {
                     sizes="(max-width: 1024px) min(100vw, 28rem), 420px"
                     priority
                     fetchPriority="high"
-                    onError={() => setPhotoSrc(PHOTO_FALLBACK)}
+                    onError={() => {
+                      if (photoSrc !== PHOTO_FALLBACK) {
+                        setPhotoSrc(PHOTO_FALLBACK);
+                      }
+                    }}
                   />
                 </div>
               </div>
