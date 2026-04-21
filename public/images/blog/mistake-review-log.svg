@@ -1,0 +1,32 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9FBFF"/>
+      <stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg2)"/>
+  <rect x="88" y="70" width="1024" height="535" rx="20" fill="#FFFFFF" stroke="#D8E5FF"/>
+  <text x="140" y="138" fill="#163261" font-size="34" font-family="Inter, Arial, sans-serif" font-weight="700">Mistake Review Log</text>
+  <text x="140" y="176" fill="#3F5E8A" font-size="22" font-family="Inter, Arial, sans-serif">Tag errors and apply targeted fixes</text>
+
+  <rect x="140" y="224" width="920" height="72" rx="12" fill="#F4F8FF"/>
+  <text x="172" y="270" fill="#0B1E3F" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Tag</text>
+  <text x="382" y="270" fill="#0B1E3F" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Example Fix</text>
+  <text x="918" y="270" fill="#0B1E3F" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Time</text>
+
+  <rect x="140" y="308" width="920" height="76" rx="12" fill="#FFFFFF" stroke="#DBE8FF"/>
+  <text x="172" y="355" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">Misread question</text>
+  <text x="382" y="355" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">Rewrite prompt in your own words</text>
+  <text x="932" y="355" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">10 min</text>
+
+  <rect x="140" y="396" width="920" height="76" rx="12" fill="#FFFFFF" stroke="#DBE8FF"/>
+  <text x="172" y="443" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">Concept confusion</text>
+  <text x="382" y="443" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">Micro-lesson + 5 targeted problems</text>
+  <text x="932" y="443" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">25 min</text>
+
+  <rect x="140" y="484" width="920" height="76" rx="12" fill="#FFFFFF" stroke="#DBE8FF"/>
+  <text x="172" y="531" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">Speed collapse</text>
+  <text x="382" y="531" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">Short timed bursts, accuracy first</text>
+  <text x="932" y="531" fill="#23406C" font-size="21" font-family="Inter, Arial, sans-serif">20 min</text>
+</svg>
